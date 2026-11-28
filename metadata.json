@@ -1,0 +1,6 @@
+{
+  "name": "Bihre",
+  "description": "Bilingual Ethiopian university study platform with color-coded textbook highlighting, auto-extracted notes, AI concept linking, offline access, Telebirr subscriptions, and real-time study rooms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
